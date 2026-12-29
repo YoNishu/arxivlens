@@ -1,0 +1,38 @@
+fastapi[standard]>=0.115.0
+uvicorn[standard]>=0.30.0
+jinja2>=3.1.0
+
+# Database
+sqlalchemy[asyncio]>=2.0,<2.2
+asyncpg>=0.30.0
+aiosqlite>=0.20.0
+
+# AI — Azure OpenAI (AI Foundry)
+openai>=1.40,<4
+
+# arXiv
+arxiv>=2.4.0,<5
+feedparser>=6.0.0
+
+# PDF text extraction
+pymupdf>=1.24.3,<3
+
+# HTTP
+httpx>=0.27.0
+
+# Azure
+azure-storage-blob>=12.20.0
+azure-identity>=1.17.0
+aiohttp>=3.9.0
+certifi
+
+# Configuration
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Scheduling
+apscheduler>=3.10.0
+
+# MCP
+fastmcp>=2.3,<5
